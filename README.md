@@ -72,6 +72,12 @@ El script compila el binario release, monta un AppDir, descarga `appimagetool` e
 - El canal vendor solo se observa. Solicitar reportes de batería/feature vendor implicaría escribir en el dispositivo, lo que el original explícitamente no hace.
 - La vibración usa la interfaz de force feedback del kernel. Controladores que no exponen dispositivo FF muestran los botones pero no pueden vibrar.
 
+## Screenshots
+
+![Página de test](assets/screenshots/test-page.png)
+![Configuración](assets/screenshots/settings.png)
+![Mando conectado](assets/screenshots/connected.png)
+
 ## License
 
 MIT. Ver [LICENSE](LICENSE) y [NOTICE](NOTICE). Copyright original (c) 2026 Otavio Sousa. La geometría del controlador, glifos y arte provienen del repositorio original.
@@ -155,3 +161,9 @@ The script builds the release binary, stages an AppDir, downloads `appimagetool`
 ## License
 
 MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Original copyright (c) 2026 Otavio Sousa. The controller geometry, glyphs and artwork come from the original repository.
+
+## Screenshots
+
+![Test page](assets/screenshots/test-page.png)
+![Settings](assets/screenshots/settings.png)
+![Connected controller](assets/screenshots/connected.png)
