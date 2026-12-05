@@ -1,0 +1,21 @@
+# NovaHub Linux — udev rules
+#
+# The tester only reads input and vendor-channel HID reports. On a default
+# distribution the hidraw nodes are root-only; these rules grant the locally
+# logged-in user access through systemd-logind's uaccess ACL, without making
+# the devices world-readable.
+#
+# Install with:
+#   sudo install -Dm644 90-novahub.rules /etc/udev/rules.d/90-novahub.rules
+#   sudo udevadm control --reload-rules && sudo udevadm trigger
+#
+# Reconnect the controller after installing the rules.
+
+# GameSir Nova Lite and the 2.4 GHz XInput receiver (XInput + vendor channel).
+KERNEL=="hidraw*", ATTRS{idVendor}=="3537", MODE="0660", TAG+="uaccess"
+
+# Switch Pro-compatible controllers (GameSir Nova Lite in Switch mode).
+KERNEL=="hidraw*", ATTRS{idVendor}=="057e", ATTRS{idProduct}=="2009", MODE="0660", TAG+="uaccess"
+
+# DualShock 4-compatible mode.
+KERNEL=="hidraw*", ATTRS{idVendor}=="054c", ATTRS{idProduct}=="09cc", MODE="0660", TAG+="uaccess"

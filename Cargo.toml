@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/novahub-core",
+    "crates/novahub-platform",
+    "crates/novahub-probe",
+    "crates/novahub",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["NovaHub Linux port contributors"]
+
+[profile.release]
+lto = "thin"
+strip = true

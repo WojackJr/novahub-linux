@@ -1,0 +1,28 @@
+/target
+/dist
+*.AppImage
+*.tar.gz
+squashfs-root/
+
+# Cargo defaults
+/target/
+/dist/
+**/target/**
+**/dist/
+
+# User-specific
+*.rmeta
+*.ris
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AppImage
+*.AppImage

@@ -1,0 +1,9 @@
+#!/bin/sh
+# AppRun entry point for the NovaHub AppImage.
+set -eu
+
+HERE=$(dirname "$(readlink -f "$0")")
+export NOVAHUB_APPIMAGE=1
+
+# Prefer the bundled libraries, but keep the host's Vulkan/GL drivers.
+exec "$HERE/usr/bin/novahub" "$@"

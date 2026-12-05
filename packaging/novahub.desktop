@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Nova Linux
+GenericName=GameSir Nova Lite tester
+Comment=Test, calibrate and monitor GameSir Nova Lite controllers
+Comment[pt_BR]=Teste, calibre e monitore controles GameSir Nova Lite
+Comment[es]=Prueba, calibra y monitoriza mandos GameSir Nova Lite
+Exec=novahub
+Icon=novahub
+Terminal=false
+Categories=Utility;HardwareSettings;
+Keywords=gamepad;controller;gamesir;novalite;test;calibration;
+StartupWMClass=novahub

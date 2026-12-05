@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1A2B45"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F8FF"/>
+      <stop offset="1" stop-color="#C9DBF2"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8BE9FF"/>
+      <stop offset="1" stop-color="#3CB8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="none" stroke="#2C4466" stroke-width="8"/>
+
+  <!-- controller body -->
+  <path d="M 170 166 H 342 C 392 166 430 202 438 252 C 448 316 424 366 382 366 C 348 366 330 334 310 308 H 202 C 182 334 164 366 130 366 C 88 366 64 316 74 252 C 82 202 120 166 170 166 Z"
+        fill="url(#pad)"/>
+
+  <!-- d-pad -->
+  <rect x="132" y="226" width="24" height="72" rx="8" fill="#162338"/>
+  <rect x="108" y="250" width="72" height="24" rx="8" fill="#162338"/>
+
+  <!-- left stick -->
+  <circle cx="222" cy="286" r="25" fill="#162338"/>
+  <circle cx="222" cy="286" r="13" fill="url(#accent)"/>
+
+  <!-- right stick -->
+  <circle cx="278" cy="286" r="25" fill="#162338"/>
+  <circle cx="278" cy="286" r="13" fill="url(#accent)"/>
+
+  <!-- face buttons -->
+  <circle cx="372" cy="224" r="13" fill="#162338"/>
+  <circle cx="402" cy="254" r="13" fill="url(#accent)"/>
+  <circle cx="372" cy="284" r="13" fill="#162338"/>
+  <circle cx="342" cy="254" r="13" fill="#162338"/>
+
+  <!-- center hint -->
+  <rect x="238" y="220" width="24" height="8" rx="4" fill="#9DB4CF"/>
+  <rect x="246" y="212" width="8" height="24" rx="4" fill="#9DB4CF"/>
+</svg>

@@ -1,0 +1,25 @@
+NovaHub Linux
+=============
+
+This project is a native Linux port of NovaHub, the GameSir Nova Lite tester
+by Otavio Sousa:
+
+    https://github.com/otaviossousa/NovaHub
+
+The original application and its artwork are distributed under the MIT
+License. The copyright notice and permission notice are reproduced in
+LICENSE.
+
+Original assets copied into `assets/` and `packaging/`:
+
+    assets/icon.png        NovaHub application icon
+    assets/logo-white.png  NovaHub wordmark
+    assets/brand-name.png  GameSir wordmark used by ControllerView
+    packaging/novahub.png  square AppImage icon derived from assets/icon.png
+
+The vector geometry for the controller, the combination glyphs and the
+connection icons was ported from the original WPF sources
+(`ControllerView.cs`, `CombinationGlyph.cs`, `MainWindow.xaml`).
+
+The Linux port replaces XInput, Windows.Gaming.Input and the Windows HID API
+with evdev/gilrs, hidraw and sysfs. It never writes to the controller.

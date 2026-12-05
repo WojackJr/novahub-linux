@@ -1,0 +1,16 @@
+[package]
+name = "novahub-probe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "novahub-probe"
+path = "src/main.rs"
+
+[dependencies]
+novahub-core = { path = "../novahub-core" }
+novahub-platform = { path = "../novahub-platform" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
